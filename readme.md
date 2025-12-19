@@ -34,7 +34,7 @@ The goal of this project is to predict median house values using the California 
 
 ## 🚀 How to Run
 
-### 1. Setup
+### Setup
 Clone the repository and install dependencies:
 ```bash
 git clone https://github.com/Balparteek/California-Housing-ML.git
